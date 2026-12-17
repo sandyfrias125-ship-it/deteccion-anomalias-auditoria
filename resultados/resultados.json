@@ -1,0 +1,64 @@
+{
+  "dataset": {
+    "transacciones": 284807,
+    "fraudes": 492,
+    "tasa_fraude": 0.00173,
+    "prueba": 85443,
+    "fraudes_prueba": 148
+  },
+  "linea_base_PR_AUC_azar": 0.00173,
+  "IsolationForest_no_supervisado": {
+    "PR_AUC": 0.188,
+    "ROC_AUC": 0.947,
+    "revision_limitada": {
+      "top_0.1%": {
+        "casos_revisados": 85,
+        "fraudes_hallados": 32,
+        "recall": 0.216,
+        "precision": 0.376
+      },
+      "top_0.5%": {
+        "casos_revisados": 427,
+        "fraudes_hallados": 66,
+        "recall": 0.446,
+        "precision": 0.155
+      },
+      "top_1%": {
+        "casos_revisados": 854,
+        "fraudes_hallados": 95,
+        "recall": 0.642,
+        "precision": 0.111
+      }
+    }
+  },
+  "RegresionLogistica_supervisada": {
+    "PR_AUC": 0.704,
+    "ROC_AUC": 0.97,
+    "revision_limitada": {
+      "top_0.1%": {
+        "casos_revisados": 85,
+        "fraudes_hallados": 72,
+        "recall": 0.486,
+        "precision": 0.847
+      },
+      "top_0.5%": {
+        "casos_revisados": 427,
+        "fraudes_hallados": 123,
+        "recall": 0.831,
+        "precision": 0.288
+      },
+      "top_1%": {
+        "casos_revisados": 854,
+        "fraudes_hallados": 126,
+        "recall": 0.851,
+        "precision": 0.148
+      }
+    }
+  },
+  "exactitud_si_todo_es_legitimo": 0.9983,
+  "fraudes_no_detectados_en_top_1%": {
+    "cantidad": 22,
+    "monto_medio": 253.42,
+    "monto_medio_fraudes_detectados": 109.02
+  }
+}
